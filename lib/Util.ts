@@ -138,7 +138,7 @@ class Util {
    /* Round the number to given number of decimals. */
 
    static round(number: number, decimals: number = 0) {
-      const multiplier = Math.pow(10, decimals);
+      const multiplier = 10 ** decimals;
       return Math.round(number * multiplier) / multiplier;
    }
 
